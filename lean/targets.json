@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-052215-CCFB-DoubleAngleTriangleTilingCount",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "eef4c2debbcd463df46489b4397a5d758485e6713acf628e82156ed8bbc6963d",
+      "source": {
+        "revision": "80f3f270023110dc0455098a44423ec36a443da6",
+        "path": "README.md",
+        "sha256": "e0d9f9e593c81bb2f2ba7653d7a0313802f8c8d32a682d6593fc65abd2402af8",
+        "authors": [
+          "Yan X Zhang"
+        ],
+        "locator": "Printed and PDF page 10, Section 4, Conjecture 4, the necessary tile count for the double-angle triangle. Section 2.1 on page 3 gives the primitive integral normalization. Proposition 6 on page 8 and Lemma 5 on page 10 give the ordered side proportions. Lemma 5 also proves the count for unequal residues modulo three. The final sentence of the conjecture identifies equal residues modulo three as necessary for a counterexample.",
+        "prior_credit": "Yan X Zhang’s Lemma 5 proves the count for unequal residues modulo three. The two shorter sides of a primitive integral tile always have unequal residues modulo three, as follows from the tile equation modulo nine. Vico Bonfioli’s Proposition 83 gives the general necessity result. Bonfioli’s Corollary 187 gives a two-way classification for the tile with sides three, five, and seven."
+      },
+      "reading": {
+        "en": {
+          "statement": "If a triangle with angles $2\\alpha$, $2\\beta$, and $\\alpha+\\beta$ is tiled by $N$ congruent copies of the tile described below, then $N=(a+2b)(b+2a)m^2$ for some $m\\in\\mathbb{Z}_{>0}$.",
+          "title": "Zhang’s conjecture on tile counts for double-angle triangles",
+          "value": "The target fixes the labeled outer shape and the exact covering conditions so the necessary count can be checked uniformly for all primitive integral tiles."
+        },
+        "zh": {
+          "statement": "若一个内角分别为 $2\\alpha$、$2\\beta$ 和 $\\alpha+\\beta$ 的三角形可由下述铺块的 $N$ 个全等副本铺满，则存在 $m\\in\\mathbb{Z}_{>0}$，使得 $N=(a+2b)(b+2a)m^2$。",
+          "title": "Zhang 关于倍角三角形铺砌块数的猜想",
+          "value": "命题明确指定了外部三角形各角对应的边长及铺砌覆盖条件，以便统一核验所有本原整边铺块的块数必要条件。"
+        }
+      }
+    }
+  }
 }
